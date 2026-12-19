@@ -1,7 +1,7 @@
 from PIL import Image
 import os
 
-INPUT = "Image.jpe"
+INPUT = "ImageInput.jpe"
 OUTPUT = "output.txt"
 
 image = Image.open(INPUT).convert("RGB")
